@@ -1,33 +1,20 @@
-# Design System - Help Desk
+# Help Desk - Diseño Adaptable (Responsive Web Design)
 
 ## Descripción
 
-Este proyecto consiste en el desarrollo de una biblioteca de componentes de interfaz de usuario (UI Kit) para un Sistema de Gestión de Incidentes, utilizando únicamente HTML5 y CSS3. El objetivo es crear componentes reutilizables que mantengan una apariencia uniforme en todo el sistema.
+Este proyecto corresponde a la implementación del diseño adaptable (Responsive Web Design) del sistema Help Desk, desarrollado como parte de la Actividad #6 de la asignatura de Desarrollo de Sistemas Informáticos.
+
+Se integró el UI Kit desarrollado en la actividad anterior y se aplicaron técnicas modernas de maquetación utilizando Flexbox, CSS Grid y Media Queries para garantizar una correcta visualización en computadoras, tabletas y dispositivos móviles.
 
 ---
 
-## Componentes desarrollados
+## Funcionalidades
 
-### Botones
-- Botón Primario
-- Botón Secundario
-- Botón de Peligro
-- Estados de interacción (:hover y :focus)
-
-### Formularios
-- Campo de texto (Input)
-- Lista desplegable (Select)
-- Estilos para enfoque (Focus)
-
-### Tarjetas (Cards)
-- Contenedor para mostrar información de tickets.
-- Bordes redondeados.
-- Sombras (box-shadow).
-
-### Badges
-- Prioridad Alta
-- Prioridad Media
-- Prioridad Baja
+- Dashboard con tarjetas informativas.
+- Formulario para reportar incidentes.
+- Tabla para visualizar tickets.
+- Barra de navegación adaptable.
+- Diseño responsive para escritorio, tablet y móvil.
 
 ---
 
@@ -35,30 +22,52 @@ Este proyecto consiste en el desarrollo de una biblioteca de componentes de inte
 
 - HTML5
 - CSS3
-- Variables CSS (:root)
 - Flexbox
+- CSS Grid
 - Media Queries
-- Box Model
+- Visual Studio Code
+- Live Server
+- Git
+- GitHub
+- Google Chrome DevTools
 
 ---
 
 ## Estructura del proyecto
 
-```
-Actividad5-UI-Kit/
-│── index.html
-│── style.css
+```text
+HelpDesk/
+│
+├── index.html
+├── reportar.html
+├── tickets.html
+├── style.css
 └── README.md
 ```
 
 ---
 
-## Cómo ejecutar el proyecto
+## Diseño Responsive
 
-1. Abrir la carpeta del proyecto en Visual Studio Code.
-2. Abrir el archivo `index.html`.
-3. Ejecutar el proyecto utilizando la extensión **Live Server**.
-4. Visualizar la interfaz en el navegador.
+El proyecto implementa:
+
+- Menú de navegación adaptable mediante Flexbox.
+- Distribución de tarjetas con CSS Grid.
+- Formularios al 100% del ancho en dispositivos móviles.
+- Tablas responsivas mediante contenedores con desplazamiento horizontal.
+- Media Queries para adaptar el diseño a diferentes resoluciones de pantalla.
+
+---
+
+## Pruebas realizadas
+
+El sistema fue probado en los siguientes dispositivos:
+
+- Computadora de escritorio.
+- Tablet.
+- Teléfono móvil (iPhone 12 Pro mediante Chrome DevTools).
+
+Además, el código fue validado utilizando los validadores del W3C para HTML y CSS.
 
 ---
 
@@ -68,7 +77,6 @@ Actividad5-UI-Kit/
 
 Universidad Técnica de Manabí
 
-materia: Desarrollo de Sistemas Informáticos
+Materia: Desarrollo de Sistemas Informáticos
 
 Año: 2026
-## Actualización de la rama feature/ui-kit
